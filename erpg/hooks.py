@@ -83,7 +83,7 @@ app_license = "mit"
 # ------------
 
 # before_install = "erpg.install.before_install"
-# after_install = "erpg.install.after_install"
+after_install = "erpg.install.after_install"
 
 # Uninstallation
 # ------------

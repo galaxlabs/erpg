@@ -1,0 +1,205 @@
+{
+  "doctype": "DocType",
+  "name": "Company",
+  "module": "ERPGalaxy",
+  "custom": 0,
+  "istable": 0,
+  "autoname": "field:company_name",
+  "field_order": [
+    "company_name",
+    "company_abbr",
+    "domain",
+    "country",
+    "column_break_4",
+    "default_currency",
+    "language",
+    "time_zone",
+    "section_accounting",
+    "coa_template",
+    "fiscal_year_start",
+    "fiscal_year_end",
+    "column_break_accounting",
+    "enable_accounting",
+    "default_fiscal_year",
+    "section_address",
+    "address",
+    "phone",
+    "email",
+    "website",
+    "section_users",
+    "users"
+  ],
+  "fields": [
+    {
+      "fieldname": "company_name",
+      "fieldtype": "Data",
+      "label": "Company Name",
+      "reqd": 1,
+      "unique": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "company_abbr",
+      "fieldtype": "Data",
+      "label": "Abbreviation",
+      "reqd": 1
+    },
+    {
+      "fieldname": "domain",
+      "fieldtype": "Select",
+      "label": "Domain",
+      "options": "\nTransportation\nRetail\nServices\nManufacturing\nHealthcare\nEducation\nGovernment\nNon-Profit\nOther"
+    },
+    {
+      "fieldname": "country",
+      "fieldtype": "Link",
+      "label": "Country",
+      "options": "Country"
+    },
+    {
+      "fieldname": "column_break_4",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "default_currency",
+      "fieldtype": "Link",
+      "label": "Default Currency",
+      "options": "Currency"
+    },
+    {
+      "fieldname": "language",
+      "fieldtype": "Link",
+      "label": "Language",
+      "options": "Language"
+    },
+    {
+      "fieldname": "time_zone",
+      "fieldtype": "Select",
+      "label": "Time Zone",
+      "options": "\nUTC\nAsia/Riyadh\nAsia/Dubai\nAsia/Karachi\nAsia/Kolkata\nAsia/Singapore\nAsia/Kuala_Lumpur"
+    },
+    {
+      "fieldname": "section_accounting",
+      "fieldtype": "Section Break",
+      "label": "Accounting Settings"
+    },
+    {
+      "fieldname": "coa_template",
+      "fieldtype": "Select",
+      "label": "COA Template",
+      "options": "\nGAAP\nIFRS\nUK\nSKR03\nPCG\nKSA\nNGO\nPK\nMY\nUAE"
+    },
+    {
+      "fieldname": "fiscal_year_start",
+      "fieldtype": "Date",
+      "label": "Fiscal Year Start"
+    },
+    {
+      "fieldname": "fiscal_year_end",
+      "fieldtype": "Date",
+      "label": "Fiscal Year End"
+    },
+    {
+      "fieldname": "column_break_accounting",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "enable_accounting",
+      "fieldtype": "Check",
+      "label": "Enable Accounting",
+      "default": 1
+    },
+    {
+      "fieldname": "default_fiscal_year",
+      "fieldtype": "Link",
+      "label": "Default Fiscal Year",
+      "options": "Fiscal Year"
+    },
+    {
+      "fieldname": "section_address",
+      "fieldtype": "Section Break",
+      "label": "Contact Information"
+    },
+    {
+      "fieldname": "address",
+      "fieldtype": "Small Text",
+      "label": "Address"
+    },
+    {
+      "fieldname": "phone",
+      "fieldtype": "Data",
+      "label": "Phone"
+    },
+    {
+      "fieldname": "email",
+      "fieldtype": "Data",
+      "label": "Email"
+    },
+    {
+      "fieldname": "website",
+      "fieldtype": "Data",
+      "label": "Website"
+    },
+    {
+      "fieldname": "section_users",
+      "fieldtype": "Section Break",
+      "label": "User Access"
+    },
+    {
+      "fieldname": "users",
+      "fieldtype": "Table",
+      "label": "Company Users",
+      "options": "Company User"
+    }
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "amend": 1,
+      "cancel": 1,
+      "submit": 1,
+      "email": 1,
+      "export": 1,
+      "print": 1,
+      "report": 1,
+      "share": 1
+    },
+    {
+      "role": "ERPG Admin",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "email": 1,
+      "export": 1,
+      "print": 1,
+      "report": 1,
+      "share": 1
+    },
+    {
+      "role": "ERPG Accounts Manager",
+      "read": 1,
+      "write": 1,
+      "email": 1,
+      "export": 1,
+      "print": 1,
+      "report": 1
+    },
+    {
+      "role": "ERPG User",
+      "read": 1,
+      "email": 1,
+      "print": 1,
+      "report": 1
+    }
+  ],
+  "quick_entry": 1,
+  "track_changes": 1,
+  "search_fields": "company_name,company_abbr",
+  "sort_field": "modified",
+  "sort_order": "DESC"
+}
