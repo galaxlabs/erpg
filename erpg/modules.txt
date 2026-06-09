@@ -1,1 +1,6 @@
 ERPGalaxy
+Accounts
+Selling
+Buying
+Expenses
+Assets

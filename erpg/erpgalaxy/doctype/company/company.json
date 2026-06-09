@@ -1,10 +1,8 @@
 {
  "actions": [],
- "allow_rename": 1,
  "autoname": "field:company_name",
- "creation": "2026-05-24 17:08:00.152452",
+ "creation": "2026-05-31 22:14:18.838982",
  "doctype": "DocType",
- "editable_grid": 1,
  "engine": "InnoDB",
  "field_order": [
   "company_name",
@@ -28,7 +26,65 @@
   "email",
   "website",
   "section_users",
-  "users"
+  "users",
+  "section_basic_information",
+  "parent_company",
+  "is_group",
+  "date_of_establishment",
+  "cb_f297",
+  "company_type",
+  "legal_form",
+  "company_logo",
+  "section_address_and_contact",
+  "address_line_1",
+  "address_line_2",
+  "city",
+  "state",
+  "postal_code",
+  "cb_4c54",
+  "mobile",
+  "fax",
+  "section_registration_and_compliance",
+  "tax_id",
+  "registration_id",
+  "license_number",
+  "cb_196f",
+  "regulatory_body",
+  "is_vat_registered",
+  "vat_registration_date",
+  "einvoice_required",
+  "zatca_registered",
+  "section_localization",
+  "cb_35f5",
+  "date_format",
+  "calendar_type",
+  "fiscal_position",
+  "section_accounting_defaults",
+  "cb_315a",
+  "default_vat_rate",
+  "default_bank_account",
+  "default_cash_account",
+  "default_receivable_account",
+  "default_payable_account",
+  "default_income_account",
+  "default_expense_account",
+  "round_off_account",
+  "write_off_account",
+  "discount_account",
+  "section_banking",
+  "default_bank_name",
+  "bank_account_number",
+  "bank_account_iban",
+  "cb_6a00",
+  "bank_account_swift",
+  "bank_currency",
+  "section_multi_company",
+  "consolidated_transactions",
+  "inter_company_transactions",
+  "cb_24a6",
+  "credit_limit",
+  "monthly_sales_target",
+  "section_user_access"
  ],
  "fields": [
   {
@@ -49,7 +105,7 @@
    "fieldname": "domain",
    "fieldtype": "Select",
    "label": "Domain",
-   "options": "\nTransportation\nRetail\nServices\nManufacturing\nHealthcare\nEducation\nGovernment\nNon-Profit"
+   "options": "\nTransportation\nRetail\nServices\nManufacturing\nHealthcare\nEducation\nGovernment\nNon-Profit\nOther"
   },
   {
    "fieldname": "country",
@@ -77,7 +133,7 @@
    "fieldname": "time_zone",
    "fieldtype": "Select",
    "label": "Time Zone",
-   "options": "\nUTC\nAsia/Riyadh\nAsia/Dubai\nAsia/Karachi\nAsia/Kolkata"
+   "options": "\nUTC\nAsia/Riyadh\nAsia/Dubai\nAsia/Karachi\nAsia/Kolkata\nAsia/Singapore\nAsia/Kuala_Lumpur"
   },
   {
    "fieldname": "section_accounting",
@@ -119,7 +175,7 @@
   {
    "fieldname": "section_address",
    "fieldtype": "Section Break",
-   "label": "Contact"
+   "label": "Contact Information"
   },
   {
    "fieldname": "address",
@@ -151,12 +207,314 @@
    "fieldtype": "Table",
    "label": "Company Users",
    "options": "Company User"
+  },
+  {
+   "fieldname": "section_basic_information",
+   "fieldtype": "Section Break",
+   "label": "Basic Information"
+  },
+  {
+   "fieldname": "parent_company",
+   "fieldtype": "Link",
+   "label": "Parent Company",
+   "options": "Company"
+  },
+  {
+   "default": "0",
+   "fieldname": "is_group",
+   "fieldtype": "Check",
+   "label": "Is Group Company"
+  },
+  {
+   "fieldname": "date_of_establishment",
+   "fieldtype": "Date",
+   "label": "Date of Establishment"
+  },
+  {
+   "fieldname": "cb_f297",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "company_type",
+   "fieldtype": "Select",
+   "label": "Company Type",
+   "options": "\nSole Proprietorship\nPartnership\nLimited Liability Company\nCorporation\nJoint Venture\nGovernment\nNon-Profit\nOther"
+  },
+  {
+   "fieldname": "legal_form",
+   "fieldtype": "Data",
+   "label": "Legal Form"
+  },
+  {
+   "fieldname": "company_logo",
+   "fieldtype": "Attach Image",
+   "label": "Company Logo"
+  },
+  {
+   "fieldname": "section_address_and_contact",
+   "fieldtype": "Section Break",
+   "label": "Address and Contact"
+  },
+  {
+   "fieldname": "address_line_1",
+   "fieldtype": "Data",
+   "label": "Address Line 1"
+  },
+  {
+   "fieldname": "address_line_2",
+   "fieldtype": "Data",
+   "label": "Address Line 2"
+  },
+  {
+   "fieldname": "city",
+   "fieldtype": "Data",
+   "label": "City"
+  },
+  {
+   "fieldname": "state",
+   "fieldtype": "Data",
+   "label": "State"
+  },
+  {
+   "fieldname": "postal_code",
+   "fieldtype": "Data",
+   "label": "Postal Code"
+  },
+  {
+   "fieldname": "cb_4c54",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "mobile",
+   "fieldtype": "Data",
+   "label": "Mobile"
+  },
+  {
+   "fieldname": "fax",
+   "fieldtype": "Data",
+   "label": "Fax"
+  },
+  {
+   "fieldname": "section_registration_and_compliance",
+   "fieldtype": "Section Break",
+   "label": "Registration and Compliance"
+  },
+  {
+   "fieldname": "tax_id",
+   "fieldtype": "Data",
+   "label": "Tax ID / VAT Number"
+  },
+  {
+   "fieldname": "registration_id",
+   "fieldtype": "Data",
+   "label": "Commercial Registration"
+  },
+  {
+   "fieldname": "license_number",
+   "fieldtype": "Data",
+   "label": "Business License"
+  },
+  {
+   "fieldname": "cb_196f",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "regulatory_body",
+   "fieldtype": "Data",
+   "label": "Regulatory Body"
+  },
+  {
+   "default": "0",
+   "fieldname": "is_vat_registered",
+   "fieldtype": "Check",
+   "label": "VAT Registered"
+  },
+  {
+   "fieldname": "vat_registration_date",
+   "fieldtype": "Date",
+   "label": "VAT Registration Date"
+  },
+  {
+   "default": "0",
+   "fieldname": "einvoice_required",
+   "fieldtype": "Check",
+   "label": "E-Invoice Required"
+  },
+  {
+   "default": "0",
+   "fieldname": "zatca_registered",
+   "fieldtype": "Check",
+   "label": "ZATCA Registered"
+  },
+  {
+   "fieldname": "section_localization",
+   "fieldtype": "Section Break",
+   "label": "Localization"
+  },
+  {
+   "fieldname": "cb_35f5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "date_format",
+   "fieldtype": "Select",
+   "label": "Date Format",
+   "options": "\nYYYY-MM-DD\nDD-MM-YYYY\nMM-DD-YYYY"
+  },
+  {
+   "fieldname": "calendar_type",
+   "fieldtype": "Select",
+   "label": "Calendar Type",
+   "options": "\nGregorian\nHijri\nBoth"
+  },
+  {
+   "fieldname": "fiscal_position",
+   "fieldtype": "Data",
+   "label": "Fiscal Position"
+  },
+  {
+   "fieldname": "section_accounting_defaults",
+   "fieldtype": "Section Break",
+   "label": "Accounting Defaults"
+  },
+  {
+   "fieldname": "cb_315a",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "15",
+   "fieldname": "default_vat_rate",
+   "fieldtype": "Float",
+   "label": "Default VAT Rate (%)"
+  },
+  {
+   "fieldname": "default_bank_account",
+   "fieldtype": "Link",
+   "label": "Default Bank Account",
+   "options": "Account"
+  },
+  {
+   "fieldname": "default_cash_account",
+   "fieldtype": "Link",
+   "label": "Default Cash Account",
+   "options": "Account"
+  },
+  {
+   "fieldname": "default_receivable_account",
+   "fieldtype": "Link",
+   "label": "Default Receivable Account",
+   "options": "Account"
+  },
+  {
+   "fieldname": "default_payable_account",
+   "fieldtype": "Link",
+   "label": "Default Payable Account",
+   "options": "Account"
+  },
+  {
+   "fieldname": "default_income_account",
+   "fieldtype": "Link",
+   "label": "Default Income Account",
+   "options": "Account"
+  },
+  {
+   "fieldname": "default_expense_account",
+   "fieldtype": "Link",
+   "label": "Default Expense Account",
+   "options": "Account"
+  },
+  {
+   "fieldname": "round_off_account",
+   "fieldtype": "Link",
+   "label": "Round Off Account",
+   "options": "Account"
+  },
+  {
+   "fieldname": "write_off_account",
+   "fieldtype": "Link",
+   "label": "Write Off Account",
+   "options": "Account"
+  },
+  {
+   "fieldname": "discount_account",
+   "fieldtype": "Link",
+   "label": "Discount Account",
+   "options": "Account"
+  },
+  {
+   "fieldname": "section_banking",
+   "fieldtype": "Section Break",
+   "label": "Banking"
+  },
+  {
+   "fieldname": "default_bank_name",
+   "fieldtype": "Data",
+   "label": "Bank Name"
+  },
+  {
+   "fieldname": "bank_account_number",
+   "fieldtype": "Data",
+   "label": "Bank Account Number"
+  },
+  {
+   "fieldname": "bank_account_iban",
+   "fieldtype": "Data",
+   "label": "IBAN"
+  },
+  {
+   "fieldname": "cb_6a00",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "bank_account_swift",
+   "fieldtype": "Data",
+   "label": "SWIFT/BIC"
+  },
+  {
+   "fieldname": "bank_currency",
+   "fieldtype": "Link",
+   "label": "Bank Account Currency",
+   "options": "Currency"
+  },
+  {
+   "fieldname": "section_multi_company",
+   "fieldtype": "Section Break",
+   "label": "Multi Company"
+  },
+  {
+   "default": "0",
+   "fieldname": "consolidated_transactions",
+   "fieldtype": "Check",
+   "label": "Consolidate Transactions"
+  },
+  {
+   "default": "0",
+   "fieldname": "inter_company_transactions",
+   "fieldtype": "Check",
+   "label": "Allow Inter-Company"
+  },
+  {
+   "fieldname": "cb_24a6",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "credit_limit",
+   "fieldtype": "Currency",
+   "label": "Credit Limit"
+  },
+  {
+   "fieldname": "monthly_sales_target",
+   "fieldtype": "Currency",
+   "label": "Monthly Sales Target"
+  },
+  {
+   "fieldname": "section_user_access",
+   "fieldtype": "Section Break",
+   "label": "User Access"
   }
  ],
- "grid_page_length": 50,
- "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2026-05-24 17:08:00.152452",
+ "modified": "2026-05-31 23:31:21.409572",
  "modified_by": "Administrator",
  "module": "ERPGalaxy",
  "name": "Company",
@@ -213,7 +571,6 @@
  ],
  "quick_entry": 1,
  "row_format": "Dynamic",
- "rows_threshold_for_grid_search": 20,
  "search_fields": "company_name,company_abbr",
  "sort_field": "modified",
  "sort_order": "DESC",
